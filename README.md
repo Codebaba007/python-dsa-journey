@@ -8,12 +8,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **123** |
-| Easy | **107** |
+| Total Problems Solved | **124** |
+| Easy | **108** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **123 Days** |
-| Current Focus | **Stack / Strings** |
+| Current Streak | **124 Days** |
+| Current Focus | **Matrix / Sorting** |
 
 ## Patterns Learned
 
@@ -174,6 +174,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 121 | Minimum Recolors to Get K Consecutive Black Blocks | Easy | Sliding Window (Fixed Size) | [Python](sliding_window/minimum_recolors_to_get_k_consecutive_black_blocks.py) |
 | 122 | Maximum Count of Positive Integer and Negative Integer | Easy | Binary Search / Arrays | [Python](binary_search/maximum_count_of_positive_integer_and_negative_integer.py) |
 | 123 | Clear Digits | Easy | Stack / Strings | [Python](stack/clear_digits.py) |
+| 124 | Delete Greatest Value in Each Row | Easy | Matrix / Sorting | [Python](matrix/delete_greatest_value_in_each_row.py) |
 ---
 
 ## milestones:
