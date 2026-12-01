@@ -8,12 +8,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **125** |
-| Easy | **109** |
+| Total Problems Solved | **126** |
+| Easy | **110** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **125 Days** |
-| Current Focus | **Hash Map / Frequency Counting** |
+| Current Streak | **126 Days** |
+| Current Focus | **Two Pointers / Strings** |
 
 ## Patterns Learned
 
@@ -176,6 +176,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 123 | Clear Digits | Easy | Stack / Strings | [Python](stack/clear_digits.py) |
 | 124 | Delete Greatest Value in Each Row | Easy | Matrix / Sorting | [Python](matrix/delete_greatest_value_in_each_row.py) |
 | 125 | Count Elements With Maximum Frequency | Easy | Hash Map / Frequency Counting | [Python](hash_map/count_elements_with_maximum_frequency.py) |
+| 126 | Find First Palindromic String in the Array | Easy | Two Pointers / Strings | [Python](two_pointers/find_first_palindromic_string_in_the_array.py) |
 ---
 
 ## milestones:
