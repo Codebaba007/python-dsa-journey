@@ -8,12 +8,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **126** |
-| Easy | **110** |
+| Total Problems Solved | **127** |
+| Easy | **111** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **126 Days** |
-| Current Focus | **Two Pointers / Strings** |
+| Current Streak | **127 Days** |
+| Current Focus | **Prefix Sum / Arrays** |
 
 ## Patterns Learned
 
@@ -177,6 +177,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 124 | Delete Greatest Value in Each Row | Easy | Matrix / Sorting | [Python](matrix/delete_greatest_value_in_each_row.py) |
 | 125 | Count Elements With Maximum Frequency | Easy | Hash Map / Frequency Counting | [Python](hash_map/count_elements_with_maximum_frequency.py) |
 | 126 | Find First Palindromic String in the Array | Easy | Two Pointers / Strings | [Python](two_pointers/find_first_palindromic_string_in_the_array.py) |
+| 127 | Left and Right Sum Differences | Easy | Prefix Sum / Arrays | [Python](prefix_sum/left_and_right_sum_differences.py) |
 ---
 
 ## milestones:
