@@ -8,12 +8,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **127** |
-| Easy | **111** |
+| Total Problems Solved | **128** |
+| Easy | **112** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **127 Days** |
-| Current Focus | **Prefix Sum / Arrays** |
+| Current Streak | **128 Days** |
+| Current Focus | **Linked List / Fast & Slow Pointers** |
 
 ## Patterns Learned
 
@@ -178,6 +178,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 125 | Count Elements With Maximum Frequency | Easy | Hash Map / Frequency Counting | [Python](hash_map/count_elements_with_maximum_frequency.py) |
 | 126 | Find First Palindromic String in the Array | Easy | Two Pointers / Strings | [Python](two_pointers/find_first_palindromic_string_in_the_array.py) |
 | 127 | Left and Right Sum Differences | Easy | Prefix Sum / Arrays | [Python](prefix_sum/left_and_right_sum_differences.py) |
+| 128 | Palindrome Linked List | Easy | Linked List / Fast & Slow Pointers | [Python](linked_list/palindrome_linked_list.py) |
 ---
 
 ## milestones:
