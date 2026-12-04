@@ -8,12 +8,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **128** |
-| Easy | **112** |
+| Total Problems Solved | **129** |
+| Easy | **113** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **128 Days** |
-| Current Focus | **Linked List / Fast & Slow Pointers** |
+| Current Streak | **129 Days** |
+| Current Focus | **Math / Bit Manipulation** |
 
 ## Patterns Learned
 
@@ -179,6 +179,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 126 | Find First Palindromic String in the Array | Easy | Two Pointers / Strings | [Python](two_pointers/find_first_palindromic_string_in_the_array.py) |
 | 127 | Left and Right Sum Differences | Easy | Prefix Sum / Arrays | [Python](prefix_sum/left_and_right_sum_differences.py) |
 | 128 | Palindrome Linked List | Easy | Linked List / Fast & Slow Pointers | [Python](linked_list/palindrome_linked_list.py) |
+| 129 | Number of Steps to Reduce a Number to Zero | Easy | Math / Bit Manipulation | [Python](math/number_of_steps_to_reduce_a_number_to_zero.py) |
 ---
 
 ## milestones:
