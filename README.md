@@ -8,12 +8,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **129** |
-| Easy | **113** |
+| Total Problems Solved | **130** |
+| Easy | **114** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **129 Days** |
-| Current Focus | **Math / Bit Manipulation** |
+| Current Streak | **130 Days** |
+| Current Focus | **Strings / Counting** |
 
 ## Patterns Learned
 
@@ -180,6 +180,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 127 | Left and Right Sum Differences | Easy | Prefix Sum / Arrays | [Python](prefix_sum/left_and_right_sum_differences.py) |
 | 128 | Palindrome Linked List | Easy | Linked List / Fast & Slow Pointers | [Python](linked_list/palindrome_linked_list.py) |
 | 129 | Number of Steps to Reduce a Number to Zero | Easy | Math / Bit Manipulation | [Python](math/number_of_steps_to_reduce_a_number_to_zero.py) |
+| 130 | Determine if String Halves Are Alike | Easy | Strings / Counting | [Python](strings/determine_if_string_halves_are_alike.py) |
 ---
 
 ## milestones:
