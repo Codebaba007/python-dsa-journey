@@ -8,12 +8,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **132** |
-| Easy | **116** |
+| Total Problems Solved | **133** |
+| Easy | **117** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **132 Days** |
-| Current Focus | **Arrays / Monotonicity** |
+| Current Streak | **133 Days** |
+| Current Focus | **Arrays / Single Pass** |
 ## Patterns Learned
 
 - Hash Map
@@ -182,6 +182,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 130 | Determine if String Halves Are Alike | Easy | Strings / Counting | [Python](strings/determine_if_string_halves_are_alike.py) |
 | 131 | Sign of the Product of an Array | Easy | Arrays / Math | [Python](arrays/sign_of_the_product_of_an_array.py) |
 | 132 | Monotonic Array | Easy | Arrays / Monotonicity | [Python](arrays/monotonic_array.py) |
+| 133 | Check If All 1's Are at Least Length K Places Away | Easy | Arrays / Single Pass | [Python](arrays/check_if_all_1s_are_at_least_length_k_places_away.py) |
 ---
 
 ## milestones:
