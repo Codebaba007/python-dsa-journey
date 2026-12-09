@@ -3,17 +3,16 @@
 A structured record of my journey learning **Data Structures and Algorithms (DSA)** using **Python**.
 
 This repository documents my progress toward becoming a better problem solver by consistently practicing algorithmic thinking, writing clean code, and mastering common interview patterns.
-
 ## Progress
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **133** |
-| Easy | **117** |
+| Total Problems Solved | **134** |
+| Easy | **118** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **133 Days** |
-| Current Focus | **Arrays / Single Pass** |
+| Current Streak | **134 Days** |
+| Current Focus | **Strings / Hash Set** |
 ## Patterns Learned
 
 - Hash Map
@@ -183,6 +182,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 131 | Sign of the Product of an Array | Easy | Arrays / Math | [Python](arrays/sign_of_the_product_of_an_array.py) |
 | 132 | Monotonic Array | Easy | Arrays / Monotonicity | [Python](arrays/monotonic_array.py) |
 | 133 | Check If All 1's Are at Least Length K Places Away | Easy | Arrays / Single Pass | [Python](arrays/check_if_all_1s_are_at_least_length_k_places_away.py) |
+| 134 | Count the Number of Consistent Strings | Easy | Strings / Hash Set | [Python](strings/count_the_number_of_consistent_strings.py) |
 ---
 
 ## milestones:
