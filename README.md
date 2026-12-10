@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **134** |
-| Easy | **118** |
+| Total Problems Solved | **135** |
+| Easy | **119** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **134 Days** |
-| Current Focus | **Strings / Hash Set** |
+| Current Streak | **135 Days** |
+| Current Focus | **Arrays / Math** |
 ## Patterns Learned
 
 - Hash Map
@@ -183,6 +183,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 132 | Monotonic Array | Easy | Arrays / Monotonicity | [Python](arrays/monotonic_array.py) |
 | 133 | Check If All 1's Are at Least Length K Places Away | Easy | Arrays / Single Pass | [Python](arrays/check_if_all_1s_are_at_least_length_k_places_away.py) |
 | 134 | Count the Number of Consistent Strings | Easy | Strings / Hash Set | [Python](strings/count_the_number_of_consistent_strings.py) |
+| 135 | Difference Between Element Sum and Digit Sum of an Array | Easy | Arrays / Math | [Python](arrays/difference_between_element_sum_and_digit_sum.py) |
 ---
 
 ## milestones:
