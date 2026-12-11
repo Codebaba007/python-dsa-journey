@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **135** |
-| Easy | **119** |
+| Total Problems Solved | **136** |
+| Easy | **120** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **135 Days** |
-| Current Focus | **Arrays / Math** |
+| Current Streak | **136 Days** |
+| Current Focus | **Strings / Traversal** |
 ## Patterns Learned
 
 - Hash Map
@@ -184,6 +184,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 133 | Check If All 1's Are at Least Length K Places Away | Easy | Arrays / Single Pass | [Python](arrays/check_if_all_1s_are_at_least_length_k_places_away.py) |
 | 134 | Count the Number of Consistent Strings | Easy | Strings / Hash Set | [Python](strings/count_the_number_of_consistent_strings.py) |
 | 135 | Difference Between Element Sum and Digit Sum of an Array | Easy | Arrays / Math | [Python](arrays/difference_between_element_sum_and_digit_sum.py) |
+| 136 | Maximum Number of Words Found in Sentences | Easy | Strings / Traversal | [Python](strings/maximum_number_of_words_found_in_sentences.py) |
 ---
 
 ## milestones:
