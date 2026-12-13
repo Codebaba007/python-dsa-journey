@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **137** |
-| Easy | **121** |
+| Total Problems Solved | **138** |
+| Easy | **122** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **137 Days** |
-| Current Focus | **Arrays / Digit Counting** |
+| Current Streak | **138 Days** |
+| Current Focus | **Hash Map / Frequency Counting** |
 ## Patterns Learned
 
 - Hash Map
@@ -186,6 +186,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 135 | Difference Between Element Sum and Digit Sum of an Array | Easy | Arrays / Math | [Python](arrays/difference_between_element_sum_and_digit_sum.py) |
 | 136 | Maximum Number of Words Found in Sentences | Easy | Strings / Traversal | [Python](strings/maximum_number_of_words_found_in_sentences.py) |
 | 137 | Find Numbers with Even Number of Digits | Easy | Arrays / Digit Counting | [Python](arrays/find_numbers_with_even_number_of_digits.py) |
+| 138 | Find Common Characters | Easy | Hash Map / Frequency Counting | [Python](hash_map/find_common_characters.py) |
 ---
 
 ## milestones:
