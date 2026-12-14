@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **138** |
-| Easy | **122** |
+| Total Problems Solved | **139** |
+| Easy | **123** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **138 Days** |
-| Current Focus | **Hash Map / Frequency Counting** |
+| Current Streak | **139 Days** |
+| Current Focus | **Arrays / Contribution Counting** |
 ## Patterns Learned
 
 - Hash Map
@@ -187,6 +187,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 136 | Maximum Number of Words Found in Sentences | Easy | Strings / Traversal | [Python](strings/maximum_number_of_words_found_in_sentences.py) |
 | 137 | Find Numbers with Even Number of Digits | Easy | Arrays / Digit Counting | [Python](arrays/find_numbers_with_even_number_of_digits.py) |
 | 138 | Find Common Characters | Easy | Hash Map / Frequency Counting | [Python](hash_map/find_common_characters.py) |
+| 139 | Sum of All Odd Length Subarrays | Easy | Arrays / Contribution Counting | [Python](arrays/sum_of_all_odd_length_subarrays.py) |
 ---
 
 ## milestones:
