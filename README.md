@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **140** |
-| Easy | **124** |
+| Total Problems Solved | **141** |
+| Easy | **125** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **140 Days** |
-| Current Focus | **Math / Digit Manipulation** |
+| Current Streak | **141 Days** |
+| Current Focus | **Arrays / Sorting** |
 ## Patterns Learned
 
 - Hash Map
@@ -189,6 +189,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 138 | Find Common Characters | Easy | Hash Map / Frequency Counting | [Python](hash_map/find_common_characters.py) |
 | 139 | Sum of All Odd Length Subarrays | Easy | Arrays / Contribution Counting | [Python](arrays/sum_of_all_odd_length_subarrays.py) |
 | 140 | Count the Digits That Divide a Number | Easy | Math / Digit Manipulation | [Python](math/count_the_digits_that_divide_a_number.py) |
+| 141 | Find Target Indices After Sorting Array | Easy | Arrays / Sorting | [Python](binary_search/find_target_indices_after_sorting_array.py) |
 ---
 
 ## milestones:
