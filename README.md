@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **141** |
-| Easy | **125** |
+| Total Problems Solved | **142** |
+| Easy | **126** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **141 Days** |
-| Current Focus | **Arrays / Sorting** |
+| Current Streak | **142 Days** |
+| Current Focus | **Arrays / Hash Set** |
 ## Patterns Learned
 
 - Hash Map
@@ -190,6 +190,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 139 | Sum of All Odd Length Subarrays | Easy | Arrays / Contribution Counting | [Python](arrays/sum_of_all_odd_length_subarrays.py) |
 | 140 | Count the Digits That Divide a Number | Easy | Math / Digit Manipulation | [Python](math/count_the_digits_that_divide_a_number.py) |
 | 141 | Find Target Indices After Sorting Array | Easy | Arrays / Sorting | [Python](binary_search/find_target_indices_after_sorting_array.py) |
+| 142 | Check If N and Its Double Exist | Easy | Arrays / Hash Set | [Python](hash_map/check_if_n_and_its_double_exist.py) |
 ---
 
 ## milestones:
