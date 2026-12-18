@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **142** |
-| Easy | **126** |
+| Total Problems Solved | **143** |
+| Easy | **127** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **142 Days** |
-| Current Focus | **Arrays / Hash Set** |
+| Current Streak | **143 Days** |
+| Current Focus | **Hash Map / Frequency Counting** |
 ## Patterns Learned
 
 - Hash Map
@@ -191,6 +191,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 140 | Count the Digits That Divide a Number | Easy | Math / Digit Manipulation | [Python](math/count_the_digits_that_divide_a_number.py) |
 | 141 | Find Target Indices After Sorting Array | Easy | Arrays / Sorting | [Python](binary_search/find_target_indices_after_sorting_array.py) |
 | 142 | Check If N and Its Double Exist | Easy | Arrays / Hash Set | [Python](hash_map/check_if_n_and_its_double_exist.py) |
+| 143 | Maximum Number of Pairs in Array | Easy | Hash Map / Frequency Counting | [Python](hash_map/maximum_number_of_pairs_in_array.py) |
 ---
 
 ## milestones:
