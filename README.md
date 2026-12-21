@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **145** |
-| Easy | **129** |
+| Total Problems Solved | **146** |
+| Easy | **130** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **145 Days** |
-| Current Focus | **Math / Prefix Sum** |
+| Current Streak | **146 Days** |
+| Current Focus | **Matrix / Traversal** |
 ## Patterns Learned
 
 - Hash Map
@@ -194,6 +194,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 143 | Maximum Number of Pairs in Array | Easy | Hash Map / Frequency Counting | [Python](hash_map/maximum_number_of_pairs_in_array.py) |
 | 144 | Number of Common Factors | Easy | Math / Counting | [Python](math/number_of_common_factors.py) |
 | 145 | Find the Pivot Integer | Easy | Math / Prefix Sum | [Python](math/find_the_pivot_integer.py) |
+| 146 | Count Negative Numbers in a Sorted Matrix | Easy | Matrix / Traversal | [Python](matrix/count_negative_numbers_in_a_sorted_matrix.py) |
 ---
 
 ## milestones:
