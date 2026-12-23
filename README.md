@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **147** |
-| Easy | **131** |
+| Total Problems Solved | **148** |
+| Easy | **132** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **147 Days** |
-| Current Focus | Arrays / Simulation |
+| Current Streak | **148 Days** |
+| Current Focus | Arrays / Prefix & Suffix |
 ## Patterns Learned
 
 - Hash Map
@@ -196,6 +196,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 145 | Find the Pivot Integer | Easy | Math / Prefix Sum | [Python](math/find_the_pivot_integer.py) |
 | 146 | Count Negative Numbers in a Sorted Matrix | Easy | Matrix / Traversal | [Python](matrix/count_negative_numbers_in_a_sorted_matrix.py) |
 | 147 | Final Value of Variable After Performing Operations | Easy | Arrays / Simulation | [Python](arrays/final_value_of_variable_after_performing_operations.py) |
+| 148 | Find the Distinct Difference Array | Easy | Arrays / Hash Set / Prefix & Suffix | [Python](arrays/find_the_distinct_difference_array.py) |
 ---
 
 ## milestones:
