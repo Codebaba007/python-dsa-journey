@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **148** |
-| Easy | **132** |
+| Total Problems Solved | **149** |
+| Easy | **133** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **148 Days** |
-| Current Focus | Arrays / Prefix & Suffix |
+| Current Streak | **149 Days** |
+| Current Focus | Strings / Traversal |
 ## Patterns Learned
 
 - Hash Map
@@ -197,6 +197,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 146 | Count Negative Numbers in a Sorted Matrix | Easy | Matrix / Traversal | [Python](matrix/count_negative_numbers_in_a_sorted_matrix.py) |
 | 147 | Final Value of Variable After Performing Operations | Easy | Arrays / Simulation | [Python](arrays/final_value_of_variable_after_performing_operations.py) |
 | 148 | Find the Distinct Difference Array | Easy | Arrays / Hash Set / Prefix & Suffix | [Python](arrays/find_the_distinct_difference_array.py) |
+| 149 | Maximum Nesting Depth of the Parentheses | Easy | Strings / Stack / Traversal | [Python](strings/maximum_nesting_depth_of_the_parentheses.py) |
 ---
 
 ## milestones:
