@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **150** |
-| Easy | **134** |
+| Total Problems Solved | **151** |
+| Easy | **135** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **150 Days** |
-| Current Focus | Arrays / Simulation |
+| Current Streak | **151 Days** |
+| Current Focus | Arrays / Prefix Sum |
 ## Patterns Learned
 
 - Hash Map
@@ -199,6 +199,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 148 | Find the Distinct Difference Array | Easy | Arrays / Hash Set / Prefix & Suffix | [Python](arrays/find_the_distinct_difference_array.py) |
 | 149 | Maximum Nesting Depth of the Parentheses | Easy | Strings / Stack / Traversal | [Python](strings/maximum_nesting_depth_of_the_parentheses.py) |
 | 150 | Concatenation of Array | Easy | Arrays / Simulation | [Python](arrays/concatenation_of_array.py) |
+| 151 | Running Sum of 1d Array | Easy | Arrays / Prefix Sum | [Python](arrays/running_sum_of_1d_array.py) |
 ---
 
 ## milestones:
