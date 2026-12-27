@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **151** |
-| Easy | **135** |
+| Total Problems Solved | **152** |
+| Easy | **136** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **151 Days** |
-| Current Focus | Arrays / Prefix Sum |
+| Current Streak | **152 Days** |
+| Current Focus | Hash Map / Frequency Counting |
 ## Patterns Learned
 
 - Hash Map
@@ -200,6 +200,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 149 | Maximum Nesting Depth of the Parentheses | Easy | Strings / Stack / Traversal | [Python](strings/maximum_nesting_depth_of_the_parentheses.py) |
 | 150 | Concatenation of Array | Easy | Arrays / Simulation | [Python](arrays/concatenation_of_array.py) |
 | 151 | Running Sum of 1d Array | Easy | Arrays / Prefix Sum | [Python](arrays/running_sum_of_1d_array.py) |
+| 152 | Number of Good Pairs | Easy | Hash Map / Frequency Counting | [Python](hash_map/number_of_good_pairs.py) |
 ---
 
 ## milestones:
