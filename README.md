@@ -7,11 +7,11 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **152** |
-| Easy | **136** |
+| Total Problems Solved | **153** |
+| Easy | **137** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **152 Days** |
+| Current Streak | **153 Days** |
 | Current Focus | Hash Map / Frequency Counting |
 ## Patterns Learned
 
@@ -201,6 +201,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 150 | Concatenation of Array | Easy | Arrays / Simulation | [Python](arrays/concatenation_of_array.py) |
 | 151 | Running Sum of 1d Array | Easy | Arrays / Prefix Sum | [Python](arrays/running_sum_of_1d_array.py) |
 | 152 | Number of Good Pairs | Easy | Hash Map / Frequency Counting | [Python](hash_map/number_of_good_pairs.py) |
+| 153 | Maximum Number of Balloons | Easy | Hash Map / Frequency Counting | [Python](hash_map/maximum_number_of_balloons.py) |
 ---
 
 ## milestones:
