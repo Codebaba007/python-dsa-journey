@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **155** |
-| Easy | **139** |
+| Total Problems Solved | **156** |
+| Easy | **140** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **155 Days** |
-| Current Focus | Binary Search |
+| Current Streak | **156 Days** |
+| Current Focus | Binary Search | |
 ## Patterns Learned
 
 - Hash Map
@@ -204,6 +204,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 153 | Maximum Number of Balloons | Easy | Hash Map / Frequency Counting | [Python](hash_map/maximum_number_of_balloons.py) |
 | 154 | Kth Missing Positive Number | Easy | Binary Search | [Python](binary_search/kth_missing_positive_number.py) |
 | 155 | Guess Number Higher or Lower | Easy | Binary Search | [Python](binary_search/guess_number_higher_or_lower.py) |
+| 156 | Search a 2D Matrix | Easy | Binary Search / Matrix | [Python](binary_search/search_a_2d_matrix.py) |
 ---
 
 ## milestones:
