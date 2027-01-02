@@ -7,12 +7,12 @@ This repository documents my progress toward becoming a better problem solver by
 
 | Metric | Value |
 |--------|------:|
-| Total Problems Solved | **157** |
-| Easy | **141** |
+| Total Problems Solved | **158** |
+| Easy | **142** |
 | Medium | **16** |
 | Hard | **0** |
-| Current Streak | **157 Days** |
-| Current Focus | Hash Map / Frequency Counting |
+| Current Streak | **158 Days** |
+| Current Focus | Arrays / Matrix Traversal |
 ## Patterns Learned
 
 - Hash Map
@@ -206,6 +206,7 @@ This section will continue to grow as I learn new algorithmic patterns.
 | 155 | Guess Number Higher or Lower | Easy | Binary Search | [Python](binary_search/guess_number_higher_or_lower.py) |
 | 156 | Search a 2D Matrix | Easy | Binary Search / Matrix | [Python](binary_search/search_a_2d_matrix.py) |
 | 157 | Check if All Characters Have Equal Number of Occurrences | Easy | Hash Map / Frequency Counting | [Python](hash_map/check_if_all_characters_have_equal_number_of_occurrences.py) |
+| 158 | Richest Customer Wealth | Easy | Arrays / Matrix Traversal | [Python](arrays/richest_customer_wealth.py) |
 ---
 
 ## milestones:
